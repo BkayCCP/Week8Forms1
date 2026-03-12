@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+    <head>
+        <title>FormForms</title>
+         <link rel="stylesheet" href="styles.css"
+    </head>
+    <body>
+        <h2 class="heading">Form Input</h2>
+
+        <form action="https://formspree.io/f/xaqpjjdr" method="POST">
+            <label for="fname">Full Name</label><br>
+            <input type="text" id="fname" name="fname"><br>
+            <label for="eAdd">Email Address </label><br>
+            <input type="text" id="eAdd" name="eAdd"><br>
+            <label for="course">Course Selection</label><br>
+            <select id="course" name="course" size="5" multiple>
+                <option value="" disabled selected>Choose a Course</option>
+                <option value="eng">English</option>
+                <option value="sci">Science</option>
+                <option value="math">Math</option>
+                <option value="his">History</option>
+                <option value="comp sci">Computer Science</option>
+            </select><br>
+            <label for="reason">Reason for Contact</label><br>
+            <input type="radio" id="reason" name="reason">Support<br>
+            <input type="radio" id="reason" name="reason">Registration<br>
+            <input type="radio" id="reason" name="reason">Comment<br>
+            <label for="message">Message</label><br>
+            <textarea id="message" name="message" cols="30" rows="10"></textarea><br>
+            <input type="submit" value="Submit" id="submit">
+        </form>
+    </body>
+</html>

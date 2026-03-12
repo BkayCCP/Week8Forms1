@@ -1,0 +1,27 @@
+body{
+    background-color:forestgreen;
+}
+form{
+    background-color:forestgreen;
+    font:bold;
+}
+label{
+    font-family:italic;
+    color:white;
+}
+input{
+    background-color:aquamarine;
+}
+textarea{
+    background-color:aquamarine;
+}
+radio{
+    background-color:aquamarine;
+}
+select{
+    background-color:aquamarine;
+}
+#submit:hover {
+    background-color:blueviolet;
+    color:white;
+}
